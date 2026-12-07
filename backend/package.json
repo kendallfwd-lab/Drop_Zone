@@ -30,6 +30,8 @@
     "test:integration": "node scripts/run-integration-tests.js",
     "seed:promotions": "node scripts/seed-promotions.js",
     "create-admin": "node scripts/create-admin.js",
+    "stack:dev": "node scripts/stack/dev-stack.mjs",
+    "stack:verify": "node scripts/stack/verify-stack.mjs",
     "test": "node --test"
   },
   "dependencies": {

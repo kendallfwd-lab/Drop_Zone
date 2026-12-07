@@ -1,0 +1,43 @@
+{
+  "hash": "77fd9c5c",
+  "configHash": "3dd4d36b",
+  "lockfileHash": "24230380",
+  "browserHash": "79a67977",
+  "optimized": {
+    "lucide-react": {
+      "src": "../../node_modules/lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "0e7260af",
+      "needsInterop": false
+    },
+    "motion/react": {
+      "src": "../../node_modules/motion/dist/es/react.mjs",
+      "file": "motion_react.js",
+      "fileHash": "5c18badd",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "ff84fc88",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "27419150",
+      "needsInterop": true
+    },
+    "react-router": {
+      "src": "../../node_modules/react-router/dist/development/index.mjs",
+      "file": "react-router.js",
+      "fileHash": "3dfb1e58",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-I3UF5RKR": {
+      "file": "chunk-I3UF5RKR.js"
+    }
+  }
+}
